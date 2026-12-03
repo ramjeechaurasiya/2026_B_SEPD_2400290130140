@@ -1,0 +1,230 @@
+# Experiment 13: Agile Workflow & Project Management
+
+**Project Name:** Cybersecurity Awareness Platform for Phishing Detection and Prevention
+
+**Prepared By:** Ramjee Chaurasiya
+
+**Role:** Team Leader
+
+## 1. Aim
+
+To demonstrate Agile project management using product backlog, sprint planning, task allocation, and a Scrum Board for the Cybersecurity Awareness Platform.
+
+## 2. Objectives
+
+1. To identify the major features of the existing project.
+2. To convert project features into user stories.
+3. To prepare a prioritized product backlog.
+4. To divide project activities into two sprints.
+5. To assign responsibilities to team members.
+6. To create a Scrum Board for tracking task progress.
+7. To understand Agile workflow and project coordination.
+
+## 3. Introduction
+
+Agile is an iterative software development approach in which a project is divided into smaller development cycles called sprints.
+
+Each sprint focuses on completing a selected set of tasks. Agile promotes collaboration, continuous feedback, adaptability, and regular improvement.
+
+Scrum is an Agile framework that helps teams organize work through product backlogs, sprint planning, daily coordination, sprint reviews, and retrospectives.
+
+For the proposed Cybersecurity Awareness Platform, Agile practices can be used to organize activities such as user authentication, cybersecurity training, phishing simulations, quizzes, progress tracking, testing, and documentation.
+
+## 4. Project Features
+
+The major features considered for the project are:
+
+1. User registration and login.
+2. Cybersecurity training material.
+3. Phishing-awareness simulation.
+4. Cybersecurity quizzes and assessments.
+5. User progress tracking.
+6. Performance feedback.
+7. Administration and content management.
+
+These features are used as the basis for the proposed product backlog.
+
+## 5. Team Details
+
+| Team Member | Role | Responsibility |
+|---|---|---|
+| Ramjee Chaurasiya | Team Leader | Project coordination, requirement planning, and documentation |
+| Nitin Jaiswal | Developer | Development-related activities |
+| Lakshay Raj | Tester | Testing and quality verification |
+
+**Note:** The above table follows the team's identified roles. Scrum responsibilities can be coordinated within the team; no separate Scrum Master or Product Owner appointment is assumed.
+
+## 6. Product Backlog
+
+### 6.1 Definition
+
+A Product Backlog is a prioritized list of features, improvements, bug fixes, and other work required for a software product.
+
+Each requirement can be represented as a user story.
+
+### 6.2 User Stories
+
+A user story describes a feature from the perspective of the person who needs it.
+
+**Format:**
+
+As a [type of user], I want [a feature], so that [a benefit].
+
+### 6.3 Product Backlog Table
+
+| Backlog ID | User Story | Priority | Story Points |
+|---|---|---|---:|
+| PB01 | As a user, I want to register and log in so that I can access my account. | High | 3 |
+| PB02 | As a user, I want to access cybersecurity training materials so that I can improve my security awareness. | High | 5 |
+| PB03 | As a user, I want to participate in phishing simulations so that I can learn to identify suspicious activities. | High | 5 |
+| PB04 | As a user, I want to attempt cybersecurity quizzes so that I can evaluate my knowledge. | Medium | 3 |
+| PB05 | As a user, I want to view my learning progress and performance feedback so that I can identify areas for improvement. | Medium | 5 |
+
+**Total Story Points: 21**
+
+## 7. Sprint Planning
+
+### 7.1 Definition
+
+Sprint planning is an Agile activity in which the team selects product backlog items for a sprint and defines the sprint goal.
+
+### 7.2 Sprint Plan
+
+| Sprint | Duration | Sprint Goal | Selected Backlog Items |
+|---|---|---|---|
+| Sprint 1 | 1 Week | User access and cybersecurity learning | PB01, PB02 |
+| Sprint 2 | 1 Week | Phishing awareness and assessment | PB03, PB04, PB05 |
+
+### 7.3 Sprint 1: User Access and Training
+
+**Duration:** 1 Week
+
+**Sprint Goal:** Plan and verify the user authentication and cybersecurity training functionality.
+
+Selected activities:
+
+1. Review registration and login requirements.
+2. Identify authentication-related tasks.
+3. Review cybersecurity training content requirements.
+4. Verify the expected user access workflow.
+5. Prepare relevant testing and documentation.
+
+### 7.4 Sprint 2: Phishing Awareness and Assessment
+
+**Duration:** 1 Week
+
+**Sprint Goal:** Plan and verify phishing simulation, quiz assessment, and progress-related functionality.
+
+Selected activities:
+
+1. Review phishing simulation requirements.
+2. Identify quiz and assessment requirements.
+3. Review score calculation and result display.
+4. Identify progress tracking requirements.
+5. Prepare testing and documentation activities.
+
+## 8. Sprint Backlog
+
+### 8.1 Definition
+
+A Sprint Backlog contains the selected work items and tasks that the team plans to complete during a sprint.
+
+### 8.2 Sprint Task Allocation
+
+| Task ID | Task Description | Assigned To | Status |
+|---|---|---|---|
+| T01 | Review authentication requirements and login workflow | Ramjee Chaurasiya | To Do |
+| T02 | Review cybersecurity training functionality | Nitin Jaiswal | To Do |
+| T03 | Prepare authentication test cases | Lakshay Raj | To Do |
+| T04 | Review phishing simulation and quiz requirements | Nitin Jaiswal | To Do |
+| T05 | Prepare assessment and progress testing documentation | Lakshay Raj | To Do |
+| T06 | Coordinate sprint activities and prepare project report | Ramjee Chaurasiya | To Do |
+
+The task allocation represents a proposed work plan. Update the status according to actual progress.
+
+## 9. Scrum Board
+
+### 9.1 Definition
+
+A Scrum Board is a visual tool used to track tasks during a sprint. It helps team members understand which tasks are pending, in progress, or completed.
+
+### 9.2 Scrum Board Representation
+
+**CYBERSECURITY AWARENESS PLATFORM — SPRINT BOARD**
+
+| TO DO | IN PROGRESS | DONE |
+|---|---|---|
+| T01 – Review authentication requirements | No tasks assigned yet | No tasks completed yet |
+| T02 – Review training functionality |  |  |
+| T03 – Prepare authentication test cases |  |  |
+| T04 – Review phishing simulation and quiz |  |  |
+| T05 – Prepare assessment testing documentation |  |  |
+| T06 – Coordinate sprint and documentation |  |  |
+
+### 9.3 Scrum Board Workflow
+
+1. New tasks are added to the To Do column.
+2. When a team member starts a task, it moves to In Progress.
+3. After the task is completed and verified, it moves to Done.
+4. The board is updated regularly to show the current project status.
+
+### 9.4 Tools
+
+The Scrum Board can be created using:
+
+- Trello
+- GitHub Projects
+- Microsoft Word
+
+The above text-based board can be used as the initial board in the practical file. A screenshot of the actual board should be attached if created using Trello or GitHub Projects.
+
+## 10. Sprint Review
+
+A Sprint Review is conducted at the end of a sprint to examine completed work and collect feedback.
+
+### 10.1 Sprint Review Parameters
+
+| Parameter | Observation |
+|---|---|
+| Total planned tasks | 6 |
+| Completed tasks | To be updated after execution |
+| In-progress tasks | To be updated after execution |
+| Pending tasks | To be updated after execution |
+| Challenges identified | To be recorded during sprint review |
+| Further improvements | Bug fixing, testing, and documentation |
+
+### 10.2 Sprint Retrospective
+
+A Sprint Retrospective helps the team identify what went well, what problems occurred, and what improvements can be made in the next sprint.
+
+Possible improvement areas include:
+
+1. Better task coordination.
+2. Clearer task responsibilities.
+3. Regular updates to the Scrum Board.
+4. Early identification of bugs.
+5. Improved communication among team members.
+
+## 11. Screenshots
+
+Attach screenshots of:
+
+1. Product Backlog.
+2. Sprint Planning.
+3. Sprint Backlog and task allocation.
+4. Scrum Board showing To Do, In Progress, and Done columns.
+5. Sprint review or project progress.
+
+## 12. Industry Mapping: Agile Workflow & Project Management
+
+Agile Workflow and Project Management is used in the software industry to organize development activities, prioritize requirements, distribute responsibilities, and monitor project progress.
+
+For the Cybersecurity Awareness Platform, product backlog items represent important system features. Sprint planning divides the work into manageable cycles, while the Scrum Board provides visibility into the status of each task.
+
+These practices improve collaboration, transparency, accountability, and continuous improvement.
+
+## 13. Result
+
+Agile project management was demonstrated for the Cybersecurity Awareness Platform through user stories, product backlog preparation, two sprint plans, task allocation, and a Scrum Board.
+
+The proposed Agile workflow provides a structured approach for organizing project activities and tracking development progress.
