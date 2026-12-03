@@ -1,0 +1,553 @@
+# Experiment 14: Software Metrics & Complexity Analysis
+
+**Project Name:** Cybersecurity Awareness Platform for Phishing Detection and Prevention
+
+**Prepared By:** Ramjee Chaurasiya
+
+**Role:** Team Leader
+
+## 1. Aim
+
+To perform software metrics and complexity analysis for the Cybersecurity Awareness Platform using size-oriented metrics, Halstead metrics, Function Point Analysis, Cyclomatic Complexity, and Control Flow Graphs (CFG) to evaluate software size, development complexity, and quality.
+
+## 2. Objectives
+
+1. To understand the concept of software metrics and measurement.
+2. To calculate size-oriented software metrics using Lines of Code (LOC).
+3. To calculate Halstead metrics using operators and operands.
+4. To perform Function Point Analysis (FPA) to estimate software functionality.
+5. To calculate Cyclomatic Complexity using control flow information.
+6. To construct Control Flow Graphs (CFG) for program modules.
+7. To understand the relationship between software complexity and quality.
+8. To study the industry application of software quality measurement.
+
+## 3. Introduction
+
+Software Metrics are quantitative measures used to evaluate different characteristics of software, such as size, complexity, quality, performance, and maintainability.
+
+Software measurement helps developers and project managers estimate development effort, identify complex modules, measure productivity, and improve software quality.
+
+For the proposed Cybersecurity Awareness Platform, software metrics can be applied to modules such as:
+
+1. User Registration and Login.
+2. Cybersecurity Training.
+3. Phishing Detection and Simulation.
+4. Quiz and Assessment.
+5. User Progress Tracking.
+6. Performance Feedback.
+7. Administration and Content Management.
+
+Different software metrics are used to evaluate the size and complexity of these modules.
+
+## 4. Size-Oriented Metrics
+
+### 4.1 Definition
+
+Size-oriented metrics are software measurements based on the size of a software program, generally measured in Lines of Code (LOC).
+
+These metrics help estimate software development productivity, quality, and maintenance requirements.
+
+### 4.2 Important Size-Oriented Metrics
+
+1. LOC (Lines of Code): Total number of source code lines in a software application.
+2. Productivity: Measures the amount of software developed per person-month.
+3. Quality: Measures the number of defects per thousand lines of code.
+4. Cost: Measures the development cost per line of code.
+5. Documentation: Measures the amount of documentation relative to software size.
+
+### 4.3 Formulas
+
+**1. Productivity**
+
+Productivity = LOC / Effort (Person-Months)
+
+**2. Defect Density**
+
+Defect Density = Number of Defects / KLOC
+
+**3. Cost per LOC**
+
+Cost per LOC = Total Development Cost / LOC
+
+Where:
+
+KLOC = LOC / 1000
+
+### 4.4 Example Calculation
+
+Assume the Cybersecurity Awareness Platform has the following estimated development data:
+
+| Parameter | Value |
+|---|---:|
+| Total Lines of Code | 5000 |
+| Development Effort | 5 Person-Months |
+| Total Defects | 20 |
+| Development Cost | ₹50,000 |
+
+**Step 1: Calculate KLOC**
+
+KLOC = 5000 / 1000
+
+KLOC = 5
+
+**Step 2: Calculate Productivity**
+
+Productivity = 5000 / 5
+
+Productivity = 1000 LOC/Person-Month
+
+**Step 3: Calculate Defect Density**
+
+Defect Density = 20 / 5
+
+Defect Density = 4 Defects/KLOC
+
+**Step 4: Calculate Cost per LOC**
+
+Cost per LOC = 50000 / 5000
+
+Cost per LOC = ₹10
+
+### 4.5 Observation
+
+The calculated productivity is 1000 LOC per person-month, defect density is 4 defects per KLOC, and development cost is ₹10 per LOC.
+
+Note: These values are assumed for practical calculation and are not actual measured project statistics.
+
+## 5. Halstead Metrics Calculation
+
+### 5.1 Definition
+
+Halstead Software Metrics are used to measure software complexity based on the number of operators and operands present in the source code.
+
+These metrics were proposed by Maurice Halstead.
+
+They help estimate program vocabulary, program length, volume, difficulty, effort, and estimated programming time.
+
+### 5.2 Important Terms
+
+| Symbol | Description |
+|---|---|
+| n1 | Number of distinct operators |
+| n2 | Number of distinct operands |
+| N1 | Total occurrences of operators |
+| N2 | Total occurrences of operands |
+| n | Program vocabulary |
+| N | Program length |
+
+### 5.3 Formulas
+
+1. Program Vocabulary:
+
+n = n1 + n2
+
+2. Program Length:
+
+N = N1 + N2
+
+3. Estimated Program Length:
+
+N̂ = n1 log2(n1) + n2 log2(n2)
+
+4. Program Volume:
+
+V = N log2(n)
+
+5. Program Difficulty:
+
+D = (n1 / 2) × (N2 / n2)
+
+6. Program Effort:
+
+E = D × V
+
+7. Estimated Programming Time:
+
+T = E / 18 seconds
+
+### 5.4 Example Calculation
+
+Consider the following C++ code for checking whether a user has entered the correct login password.
+
+```cpp
+int login(int password, int storedPassword) {
+    if (password == storedPassword) {
+        return 1;
+    }
+    return 0;
+}
+```
+
+For this example, consider the following operator and operand counts:
+
+| Category | Elements | Distinct Count | Total Count |
+|---|---|---:|---:|
+| Operators | int, (), if, ==, {}, return | 6 | 8 |
+| Operands | login, password, storedPassword, 1, 0 | 5 | 5 |
+
+Therefore:
+
+n1 = 6, n2 = 5
+
+N1 = 8, N2 = 5
+
+**Step 1: Program Vocabulary**
+
+n = n1 + n2
+
+n = 6 + 5
+
+n = 11
+
+**Step 2: Program Length**
+
+N = N1 + N2
+
+N = 8 + 5
+
+N = 13
+
+**Step 3: Estimated Program Length**
+
+N̂ = 6 log2(6) + 5 log2(5)
+
+N̂ = 15.51 + 11.61
+
+N̂ = 27.12
+
+**Step 4: Program Volume**
+
+V = N log2(n)
+
+V = 13 log2(11)
+
+V = 45.01
+
+**Step 5: Program Difficulty**
+
+D = (n1 / 2) × (N2 / n2)
+
+D = (6 / 2) × (5 / 5)
+
+D = 3
+
+**Step 6: Program Effort**
+
+E = D × V
+
+E = 3 × 45.01
+
+E = 135.03
+
+**Step 7: Programming Time**
+
+T = 135.03 / 18
+
+T = 7.50 seconds
+
+### 5.5 Observation
+
+Halstead metrics provide a quantitative understanding of the complexity of the login module. The calculated program volume is approximately 45.01 and program effort is approximately 135.03.
+
+Note: Operator counting can vary depending on the counting convention used. The above counts are assumed for this practical example.
+
+## 6. Function Point Analysis (FPA)
+
+### 6.1 Definition
+
+Function Point Analysis is a software measurement technique used to estimate the functional size of software based on the functionality delivered to the user.
+
+It measures software functionality independently of the programming language used.
+
+FPA was introduced by Allan Albrecht.
+
+### 6.2 Components of Function Point Analysis
+
+| Component | Full Form | Description |
+|---|---|---|
+| EI | External Inputs | Data entered by users |
+| EO | External Outputs | Processed information generated by the system |
+| EQ | External Inquiries | Input-output requests without significant internal processing |
+| ILF | Internal Logical Files | Data maintained within the application |
+| EIF | External Interface Files | Data maintained by external applications but referenced by the system |
+
+### 6.3 Function Point Weights
+
+| Component | Low | Average | High |
+|---|---:|---:|---:|
+| External Inputs (EI) | 3 | 4 | 6 |
+| External Outputs (EO) | 4 | 5 | 7 |
+| External Inquiries (EQ) | 3 | 4 | 6 |
+| Internal Logical Files (ILF) | 7 | 10 | 15 |
+| External Interface Files (EIF) | 5 | 7 | 10 |
+
+### 6.4 Formulas
+
+**Unadjusted Function Points (UFP)**
+
+UFP = Sum of (Count × Weight)
+
+**Value Adjustment Factor (VAF)**
+
+VAF = 0.65 + (0.01 × TDI)
+
+Where TDI is the Total Degree of Influence, calculated by adding the ratings of 14 general system characteristics.
+
+**Final Function Points**
+
+FP = UFP × VAF
+
+### 6.5 Example Calculation
+
+Consider the Cybersecurity Awareness Platform with the following estimated functional components:
+
+| Component | Count | Complexity | Weight | Total |
+|---|---:|---|---:|---:|
+| External Inputs (EI) | 4 | Average | 4 | 16 |
+| External Outputs (EO) | 3 | Average | 5 | 15 |
+| External Inquiries (EQ) | 2 | Low | 3 | 6 |
+| Internal Logical Files (ILF) | 3 | Average | 10 | 30 |
+| External Interface Files (EIF) | 1 | Low | 5 | 5 |
+| Total UFP | | | | 72 |
+
+**Step 1: Calculate UFP**
+
+UFP = 16 + 15 + 6 + 30 + 5
+
+UFP = 72
+
+**Step 2: Calculate VAF**
+
+Assume Total Degree of Influence:
+
+TDI = 35
+
+VAF = 0.65 + (0.01 × 35)
+
+VAF = 0.65 + 0.35
+
+VAF = 1.0
+
+**Step 3: Calculate Final Function Points**
+
+FP = UFP × VAF
+
+FP = 72 × 1.0
+
+FP = 72
+
+### 6.6 Observation
+
+The estimated functional size of the Cybersecurity Awareness Platform is 72 Function Points.
+
+Function Point Analysis helps estimate project size, development effort, and functionality delivered to users.
+
+Note: Component counts and complexity classifications are assumed for this practical exercise.
+
+## 7. Cyclomatic Complexity
+
+### 7.1 Definition
+
+Cyclomatic Complexity is a software metric used to measure the logical complexity of a program.
+
+It was proposed by Thomas J. McCabe in 1976.
+
+It measures the number of linearly independent paths through a program's control flow graph.
+
+A higher cyclomatic complexity indicates more independent execution paths and potentially greater testing effort.
+
+### 7.2 Formula
+
+Cyclomatic Complexity can be calculated using three methods.
+
+**Method 1: Using Edges and Nodes**
+
+V(G) = E - N + 2P
+
+Where:
+
+- E = Number of edges.
+- N = Number of nodes.
+- P = Number of connected components (normally 1 for a single connected program).
+
+**Method 2: Using Predicate Nodes**
+
+V(G) = Pn + 1
+
+Where Pn is the number of decision or predicate nodes.
+
+**Method 3: Using Regions**
+
+V(G) = R
+
+Where R represents the number of regions in the control flow graph, including the outer region.
+
+### 7.3 Example Calculation
+
+Consider the following login validation logic:
+
+```cpp
+int login(int password, int storedPassword) {
+    if (password == storedPassword) {
+        return 1;
+    }
+    return 0;
+}
+```
+
+There is one decision condition:
+
+password == storedPassword
+
+Therefore:
+
+Pn = 1
+
+Using the predicate node formula:
+
+V(G) = Pn + 1
+
+V(G) = 1 + 1
+
+V(G) = 2
+
+### 7.4 Interpretation
+
+| Cyclomatic Complexity | Interpretation |
+|---|---|
+| 1–10 | Simple program structure |
+| 11–20 | Moderately complex |
+| 21–50 | Complex |
+| Above 50 | Highly complex |
+
+These are commonly used indicative ranges, not universal quality standards.
+
+### 7.5 Observation
+
+The login module has a Cyclomatic Complexity of 2, which indicates a simple control structure.
+
+At least two independent execution paths should be tested:
+
+1. Correct password.
+2. Incorrect password.
+
+## 8. Control Flow Graphs (CFG)
+
+### 8.1 Definition
+
+A Control Flow Graph is a graphical representation of the execution flow of a program.
+
+It consists of nodes and directed edges that represent program statements and the flow of control between them.
+
+CFG is useful for understanding program structure, identifying decision points, and calculating Cyclomatic Complexity.
+
+### 8.2 Components of CFG
+
+| Component | Description |
+|---|---|
+| Node | Represents a statement or block of statements |
+| Edge | Represents the flow of control |
+| Predicate Node | Represents a decision condition |
+| Entry Node | Represents the starting point |
+| Exit Node | Represents the termination point |
+
+### 8.3 CFG Representation
+
+Consider the login validation program.
+
+**Control Flow:**
+
+1. Start
+2. Read Password
+3. Check Password == Stored Password
+4. If Yes, Return 1
+5. If No, Return 0
+6. End
+
+**Graphical Representation:**
+
+Start → Read Password → Password Match?
+
+- Yes → Return 1 → End
+- No → Return 0 → End
+
+### 8.4 CFG Calculation
+
+From the above graph:
+
+Number of Nodes (N) = 6
+
+Number of Edges (E) = 6
+
+Number of Connected Components (P) = 1
+
+Using the formula:
+
+V(G) = E - N + 2P
+
+V(G) = 6 - 6 + 2(1)
+
+V(G) = 2
+
+### 8.5 Observation
+
+The Control Flow Graph of the login module contains two independent execution paths.
+
+The calculated Cyclomatic Complexity is 2, which matches the result obtained using the predicate node method.
+
+## 9. Software Metrics Calculation Summary
+
+The following table summarizes the calculated metrics for the proposed Cybersecurity Awareness Platform.
+
+| Metric | Calculated Value |
+|---|---:|
+| Total Lines of Code | 5000 |
+| KLOC | 5 |
+| Productivity | 1000 LOC/Person-Month |
+| Defect Density | 4 Defects/KLOC |
+| Cost per LOC | ₹10 |
+| Halstead Vocabulary | 11 |
+| Halstead Program Length | 13 |
+| Halstead Volume | 45.01 |
+| Halstead Difficulty | 3 |
+| Halstead Effort | 135.03 |
+| Function Points | 72 |
+| Cyclomatic Complexity | 2 |
+
+Note: These are illustrative calculations based on assumed project data and a sample login module, not measured values from the complete application.
+
+## 10. Industry Mapping: Software Quality Measurement
+
+Software Quality Measurement is an important activity in the software industry used to evaluate the size, complexity, reliability, maintainability, and development productivity of software applications.
+
+Organizations use software metrics to identify complex modules, estimate development effort, monitor defects, and improve the quality of software products.
+
+For the Cybersecurity Awareness Platform:
+
+1. Size-oriented metrics help estimate the size and productivity of the application.
+2. Halstead metrics help analyze the complexity of individual program modules.
+3. Function Point Analysis helps estimate the functional size of the application.
+4. Cyclomatic Complexity helps identify independent execution paths and testing requirements.
+5. Control Flow Graphs help visualize program execution and identify different paths.
+6. Defect density helps monitor software quality and identify modules requiring improvement.
+
+These techniques are widely used in software development organizations for quality measurement, project estimation, testing, and maintenance.
+
+## 11. Screenshots
+
+Attach screenshots of:
+
+1. Source code used for Halstead Metrics calculation.
+2. Size-oriented metrics calculation.
+3. Function Point Analysis calculation table.
+4. Control Flow Graph of the login module.
+5. Cyclomatic Complexity calculation.
+6. Final Software Metrics Calculation Report.
+
+## 12. Result
+
+Software Metrics and Complexity Analysis were performed for the Cybersecurity Awareness Platform using Size-Oriented Metrics, Halstead Metrics, Function Point Analysis, Cyclomatic Complexity, and Control Flow Graphs.
+
+The practical demonstrated how software size, development productivity, defect density, functional size, and program complexity can be measured using standard software engineering techniques.
+
+The calculated results provide an understanding of software quality measurement and help identify areas for improving software reliability, maintainability, and testing efficiency.
