@@ -1,0 +1,213 @@
+# Experiment 12: Functional & Performance Testing
+
+**Project Name:** Cybersecurity Awareness Platform for Phishing Detection and Prevention
+
+**Module Name:** User Authentication and Login Module
+
+**Prepared By:** Ramjee Chaurasiya
+
+**Role:** Team Leader
+
+## 1. Aim
+
+To perform functional testing, black-box testing, load testing, stress testing, and regression testing on the selected module of the Cybersecurity Awareness Platform.
+
+## 2. Objectives
+
+1. To verify the functionality of the selected module using valid and invalid inputs.
+2. To apply Equivalence Partitioning.
+3. To perform Boundary Value Analysis.
+4. To evaluate system behavior under different workloads.
+5. To identify performance limitations through stress testing.
+6. To verify existing functionality after a minor modification using regression testing.
+
+## 3. Module Description
+
+The User Authentication and Login Module allows registered users to access the Cybersecurity Awareness Platform using their login credentials.
+
+The module accepts a username and password, validates the submitted information, and provides access to the user dashboard after successful authentication.
+
+## 4. Functional Testing (Black-Box Testing)
+
+### 4.1 Definition
+
+Functional testing verifies whether a software module works according to its specified requirements. Black-box testing focuses on inputs and outputs without considering the internal source code.
+
+### 4.2 Functional Test Cases
+
+| Test ID | Test Scenario | Input | Expected Output | Actual Output | Status |
+|---|---|---|---|---|---|
+| FT01 | Valid login | Correct registered credentials | Dashboard opens | To be recorded | Pending |
+| FT02 | Invalid password | Incorrect password | Error message displayed | To be recorded | Pending |
+| FT03 | Empty username | Blank username | Validation message displayed | To be recorded | Pending |
+| FT04 | Empty password | Blank password | Validation message displayed | To be recorded | Pending |
+| FT05 | Logout | Click Logout | Login page opens | To be recorded | Pending |
+
+### 4.3 Functional Testing Explanation
+
+- FT01 verifies successful login using valid credentials.
+- FT02 checks whether incorrect passwords are rejected.
+- FT03 verifies username validation.
+- FT04 verifies password validation.
+- FT05 checks whether the user can log out successfully.
+
+## 5. Equivalence Partitioning
+
+### 5.1 Definition
+
+Equivalence Partitioning is a black-box testing technique in which input data is divided into groups or partitions that are expected to behave similarly.
+
+A representative value from each partition is selected for testing.
+
+### 5.2 Assumption
+
+For demonstration, assume the login module accepts passwords having a length of 8–16 characters. The actual application's configured password rules must be checked before execution.
+
+### 5.3 Equivalence Partitions
+
+| Partition | Input Length | Expected Result |
+|---|---:|---|
+| Invalid Partition | 5 characters | Rejected |
+| Valid Partition | 10 characters | Accepted by length validation |
+| Invalid Partition | 20 characters | Rejected |
+
+### 5.4 Explanation
+
+- A password of 5 characters belongs to the invalid lower partition.
+- A password of 10 characters belongs to the valid partition.
+- A password of 20 characters belongs to the invalid upper partition.
+
+**Note:** Passing the length validation does not guarantee successful authentication. The password must also satisfy the application's other rules and match the user's account credentials.
+
+## 6. Boundary Value Analysis
+
+### 6.1 Definition
+
+Boundary Value Analysis is a testing technique that focuses on values at, immediately below, and immediately above the boundaries of an input range.
+
+### 6.2 Boundary Value Test Cases
+
+Assuming the permitted password length is 8–16 characters:
+
+| Test ID | Password Length | Expected Output | Actual Output | Status |
+|---|---:|---|---|---|
+| BVA01 | 7 | Rejected | To be recorded | Pending |
+| BVA02 | 8 | Accepted by length validation | To be recorded | Pending |
+| BVA03 | 9 | Accepted by length validation | To be recorded | Pending |
+| BVA04 | 15 | Accepted by length validation | To be recorded | Pending |
+| BVA05 | 16 | Accepted by length validation | To be recorded | Pending |
+| BVA06 | 17 | Rejected | To be recorded | Pending |
+
+### 6.3 Explanation
+
+- 7 is immediately below the minimum boundary.
+- 8 is the minimum permitted length.
+- 9 is immediately above the minimum boundary.
+- 15 is immediately below the maximum boundary.
+- 16 is the maximum permitted length.
+- 17 is immediately above the maximum boundary.
+
+These test cases help identify errors in password-length validation.
+
+## 7. Load Testing
+
+### 7.1 Definition
+
+Load testing evaluates how a software system performs under an expected workload. It measures parameters such as response time, successful requests, and system stability.
+
+### 7.2 Testing Tool
+
+Apache JMeter can be used to generate concurrent requests for the web application. A suitable test script may also be used.
+
+### 7.3 Load Testing Scenarios
+
+For demonstration, assume the target workload is up to 50 concurrent users.
+
+| Test ID | Concurrent Users | Average Response Time | Successful Requests (%) | Observation |
+|---|---:|---|---|---|
+| LT01 | 1 | To be measured | To be measured | Normal |
+| LT02 | 10 | To be measured | To be measured | To be observed |
+| LT03 | 25 | To be measured | To be measured | To be observed |
+| LT04 | 50 | To be measured | To be measured | To be observed |
+
+### 7.4 Explanation
+
+1. Execute the login request with one concurrent user.
+2. Increase the workload to 10 users.
+3. Repeat the test with 25 users.
+4. Finally, test with 50 concurrent users.
+5. Record average response time and successful request percentage.
+
+The actual measurements should be collected from the test environment.
+
+## 8. Stress Testing
+
+### 8.1 Definition
+
+Stress testing evaluates the behavior of a system beyond its expected workload. It helps identify performance limitations, failures, and recovery behavior.
+
+### 8.2 Stress Testing Scenarios
+
+The following workload levels are suggested for the test. They are not actual measured results.
+
+| Test ID | Concurrent Users | Average Response Time | Observation |
+|---|---:|---|---|
+| ST01 | 75 | To be measured | To be observed |
+| ST02 | 100 | To be measured | To be observed |
+| ST03 | 200 | To be measured | To be observed |
+
+### 8.3 Explanation
+
+- ST01 checks system behavior above the assumed expected workload.
+- ST02 increases the workload further to identify performance degradation.
+- ST03 evaluates the system under a significantly higher workload.
+
+Record response times, failed requests, and any errors observed during execution.
+
+**Important:** Perform load and stress tests only against your own local or authorized test environment. Avoid sending excessive requests to a public or third-party system.
+
+## 9. Regression Testing
+
+### 9.1 Definition
+
+Regression testing verifies that existing functionality continues to work correctly after a modification, bug fix, or code change.
+
+### 9.2 Example Modification
+
+Proposed minor modification: Add password-length validation to the login module.
+
+### 9.3 Regression Test Cases
+
+| Test ID | Existing Functionality | Before Modification | After Modification | Status |
+|---|---|---|---|---|
+| RT01 | Valid login | To be recorded | To be recorded | Pending |
+| RT02 | Invalid login | To be recorded | To be recorded | Pending |
+| RT03 | Logout | To be recorded | To be recorded | Pending |
+
+### 9.4 Explanation
+
+1. Record the behavior of existing functionality before modification.
+2. Implement the password-length validation change.
+3. Execute the same test cases again.
+4. Compare the behavior before and after modification.
+5. Verify that the change has not broken existing functionality.
+
+## 10. Screenshots
+
+Attach screenshots of the following:
+
+1. Login page of the application.
+2. Valid login test.
+3. Invalid login test.
+4. Empty input validation.
+5. Equivalence Partitioning test execution.
+6. Boundary Value Analysis test execution.
+7. JMeter load testing configuration and results, if used.
+8. Stress testing results, if executed.
+9. Regression testing before and after modification.
+
+## 11. Result
+
+Functional testing, Equivalence Partitioning, Boundary Value Analysis, load testing, stress testing, and regression testing test cases were prepared for the User Authentication and Login Module of the Cybersecurity Awareness Platform.
+
+The test plan provides a structured method for evaluating functional correctness, input validation, performance, and the effect of software modifications. Actual measurements and execution results will be recorded after testing the existing module.
