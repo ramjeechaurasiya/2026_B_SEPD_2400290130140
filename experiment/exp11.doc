@@ -1,0 +1,142 @@
+# Experiment 11: Unit & Integration Testing
+
+**Project Name:** Cybersecurity Awareness Platform for Phishing Detection and Prevention
+
+**Module Name:** User Authentication and Login Module
+
+**Prepared By:** Ramjee Chaurasiya
+
+**Role:** Team Leader
+
+## 1. Aim
+
+To perform unit testing, integration testing, and basic white-box testing on the selected module of the Cybersecurity Awareness Platform.
+
+## 2. Objectives
+
+1. To identify individual functions of the selected module.
+2. To test individual functions independently.
+3. To verify the interaction between connected components.
+4. To examine conditions and branches using white-box testing.
+5. To compare expected and actual outputs and record test results.
+
+## 3. Module Description
+
+The User Authentication and Login Module is responsible for validating user input and authenticating registered users. It checks the supplied login credentials and allows authorized users to access the platform.
+
+The module is important because it protects user accounts and controls access to cybersecurity training, quizzes, and progress information.
+
+## 4. Functions Selected for Testing
+
+The following logical functions are selected for the proposed login module. Their names should be matched with the actual function names in the project source code before submission.
+
+1. `validateUsername()` – Checks whether the username is provided.
+2. `validatePassword()` – Checks whether the password satisfies the required validation rules.
+3. `checkCredentials()` – Verifies the submitted login credentials.
+4. `loginUser()` – Coordinates the login process.
+5. `openDashboard()` – Provides access to the user dashboard after successful authentication.
+
+## 5. Source Code
+
+Attach the relevant existing login/authentication module source code from the project here.
+
+**Note:** The function names above are logical testing names. Replace them with the actual names from the source code if they differ. Do not present pseudocode as existing project code.
+
+## 6. Unit Testing
+
+### 6.1 Definition
+
+Unit testing is a software testing technique in which individual functions or components are tested independently to verify that they produce the expected output.
+
+### 6.2 Unit Test Cases
+
+| Test ID | Function | Input | Expected Output | Actual Output | Status |
+|---|---|---|---|---|---|
+| UT01 | validateUsername() | Valid username | Valid | To be recorded | Pending |
+| UT02 | validateUsername() | Empty username | Invalid | To be recorded | Pending |
+| UT03 | validatePassword() | Empty password | Invalid | To be recorded | Pending |
+| UT04 | validatePassword() | Password meeting configured rules | Valid | To be recorded | Pending |
+| UT05 | checkCredentials() | Incorrect credentials | Authentication failed | To be recorded | Pending |
+
+### 6.3 Unit Testing Explanation
+
+- UT01 checks whether the username validation function accepts a valid username.
+- UT02 checks whether an empty username is rejected.
+- UT03 verifies that an empty password is not accepted.
+- UT04 checks whether a password satisfying the configured validation rules is accepted.
+- UT05 checks whether incorrect credentials are rejected.
+
+## 7. Integration Testing
+
+### 7.1 Definition
+
+Integration testing verifies whether two or more connected modules work correctly when combined.
+
+### 7.2 Integration Test Cases
+
+| Test ID | Components Tested | Test Scenario | Expected Output | Actual Output | Status |
+|---|---|---|---|---|---|
+| IT01 | Login + User Database | Login with valid registered credentials | Authentication successful | To be recorded | Pending |
+| IT02 | Login + User Database | Login with incorrect credentials | Access denied | To be recorded | Pending |
+| IT03 | Login + Dashboard | Successful user login | User dashboard opens | To be recorded | Pending |
+
+### 7.3 Integration Testing Explanation
+
+1. IT01 verifies communication between the login module and user database.
+2. IT02 checks whether incorrect credentials are rejected during database-based authentication.
+3. IT03 verifies whether successful authentication allows navigation to the dashboard.
+
+## 8. White-Box Testing
+
+### 8.1 Definition
+
+White-box testing examines the internal logic, conditions, and execution paths of a program. It checks whether different branches of the source code execute correctly.
+
+### 8.2 Sample Conditional Logic
+
+The following is illustrative logic for login validation. It must be compared with the actual source code before being used as evidence of execution.
+
+```text
+if username is empty OR password is empty:
+    return "Invalid Input"
+
+else if checkCredentials(username, password):
+    return "Login Successful"
+
+else:
+    return "Access Denied"
+```
+
+### 8.3 White-Box Test Cases
+
+| Test ID | Branch Tested | Input Condition | Expected Output | Actual Output | Status |
+|---|---|---|---|---|---|
+| WB01 | If | Empty username | Invalid Input | To be recorded | Pending |
+| WB02 | Else-if | Correct credentials | Login Successful | To be recorded | Pending |
+| WB03 | Else | Incorrect credentials | Access Denied | To be recorded | Pending |
+
+### 8.4 Branch Testing Explanation
+
+- WB01 executes the first condition when the username is empty.
+- WB02 executes the successful authentication branch.
+- WB03 executes the failure branch when credentials are incorrect.
+
+All three branches should be executed at least once.
+
+## 9. Screenshots
+
+Attach the following screenshots as practical evidence:
+
+1. Source code of the selected authentication module.
+2. Execution of valid username validation.
+3. Execution of invalid or empty input validation.
+4. Successful login test.
+5. Failed login test.
+6. Integration testing output.
+7. White-box branch execution output.
+
+## 10. Result
+
+Unit testing, integration testing, and white-box testing were planned for the User Authentication and Login Module of the Cybersecurity Awareness Platform. The test cases identify the expected behavior of individual functions, connected components, and conditional branches.
+
+Actual outputs and Pass/Fail status will be recorded after executing the tests against the existing project code.
